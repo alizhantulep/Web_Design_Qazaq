@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Everything about transport in Almaty</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="assets/style.css">
+        <link rel="stylesheet" href="assets/transport.css">
+        <script src="assets/script.js" defer></script>
+    </head>
+<body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Almaty home">
+          <svg viewBox="0 0 42 36" aria-hidden="true">
+            <circle cx="30" cy="9" r="5" fill="currentColor"/>
+            <path d="M3 30 16 9l8 13 5-7 11 15H3Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+          </svg>
+
+          <span>almaty<span class="brand-dot">.</span></span>
+        </a>
+
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">☰</span></button>
+
+        <nav id="main-nav" aria-label="Main navigation">
+          <a href="index.html" >Home</a>
+
+          <a href="discover.html">Discover</a>
+
+          <a href="history.html">Our story</a>
+
+          <a href="events.html">What's on</a>
+
+          <a href="food.html">Eat & stay</a>
+
+          <a href="contacts.html">Contacts</a>
+          <a href="transport.html" aria-current="page">Transport</a>
+
+          <a href="visit.html" class="nav-cta">Plan your visit</a>
+          
+        </nav>
+
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>🌙</button>
+      </div>
+    </header>
+    <main id="main" class="transport-page">
+        <h1>Transport in Almaty</h1>
+        <details>
+            <summary>Bus</summary>
+            <p>
+            How to pay: By ONAY card or sending ID of bus to number 9900 by SMS. 
+            <br>Important: You can not pay directly by creditcard
+            </p>
+            <img src="assets/onay.jpeg" class="photo" alt="Onay is the card of paying for public transport in Almaty">
+        </details>
+        <details open>
+            <summary>Metro</summary>
+            <p>How to pay: By onay card <br>
+                
+                Metro stations:</p>
+                <ul class="metrostation"> 
+                    <li> Raiymbek Batyr </li>
+                    <li> Zhibek Zholy </li>
+                    <li>Almaly </li>
+                    <li>Abay</li>
+                    <li>Baikonur</li>
+                    <li>Auezov Theatre</li>
+                    <li>Alatau</li>
+                    <li>Sairan</li>
+                    <li>Moscow</li>
+                    <li>Saryarka</li>
+                    <li>Bauyrzhan Momyshuly</li>
+                </ul>
+                <img src="assets/metro.jpeg" class="photo" alt="Only Almaty has metro in Kazakhstan.">
+            
+        </details>
+        <details>
+            <summary>Airport</summary>
+            <p>Almaty International Airport is located in the Turksib district. <br>Location: <a href="https://maps.app.goo.gl/KSc8PLwXzTrak2Rw9" target="_blank" rel="noopener">View on Google Maps</a> </p>
+            <img src="assets/airport.jpg" class="photo" alt="Airport Almaty">
+        </details>
+        <section class="calculator">
+        <h2>Trip Cost Calculator</h2>
+        <p>Bus: 120 KZT per trip</p>
+        <p>Metro: 120 KZT per trip</p>
+        <p >Total: <span id="total">0</span> KZT.</p>
+        <div class="trip-controls">
+            <h3>Bus Trips</h3>
+            <button id="busMinus" aria-label="Remove bus trip">-</button>
+            <span id="busCount">0</span>
+            <button id="busPlus" aria-label="Add bus trip">+</button>
+        </div>
+        <div class="trip-controls">
+            <h3>Metro Trips</h3>
+            <button id="metroMinus" aria-label="Remove metro trip">-</button>
+            <span id="metroCount">0</span>
+            <button id="metroPlus" aria-label="Add metro trip">+</button>
+        </div>
+        <button id="reset">Reset</button>
+        </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-top">
+        <div>
+          <a class="brand" href="index.html">
+            <svg viewBox="0 0 42 36" aria-hidden="true">
+              <circle cx="30" cy="9" r="5" fill="currentColor"/>
+              <path d="M3 30 16 9l8 13 5-7 11 15H3Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            </svg>
+
+            <span>almaty.</span>
+          </a>
+
+          <p>City soul. Mountain air.<br>A small guide to a place with a big heart.</p>
+        </div>
+
+        <nav aria-label="Footer navigation">
+          <a href="discover.html">Discover</a>
+
+          <a href="history.html">Our story</a>
+
+          <a href="events.html">What's on</a>
+
+          <a href="food.html">Eat & stay</a>
+
+          <a href="contacts.html">Contacts</a>
+          <a href="transport.html">Transport</a>
+
+          <a href="visit.html">Plan your visit</a>
+        </nav>
+
+        <div class="footer-location">
+          <span class="eyebrow">SOUTH-EAST KAZAKHSTAN</span>
+
+          <p>At the foot of the<br>Trans-Ili Alatau.</p>
+
+          <a href="https://kazakhstan.travel/en/regions/almaty">Official destination guide</a>
+        </div>
+      </div>
+
+      <div class="wrap footer-bottom">
+        <p>© 2026 Almaty city guide · Student project · Independent of the city tourism office</p>
+
+        <a href="visit.html#credits">Sources & photo credits</a>
+
+        <a href="#main">Back to top</a>
+      </div>
+    </footer>
+        <script src="assets/transport.js"></script>
+    </body>
+</html>

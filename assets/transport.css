@@ -1,0 +1,135 @@
+.transport-page h1 {
+    color: var(--ink);
+    text-align: center;
+}
+.transport-page details {
+    border:1px solid var(--line);
+    padding: 20px;
+    margin: 10px auto;
+    max-width: 1000px;
+    border-radius:12px;
+    background-color: var(--paper);
+    text-align: center;
+}
+.transport-page summary{
+    font-weight: bold;
+    cursor: pointer;
+}
+.photo {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.metrostation li{
+    color: var(--ink);
+    list-style: none;
+    text-align: center;
+}
+.metrostation li::after{
+    content: "↔";
+    display: inline;
+}
+.metrostation li:nth-child(1){
+    color: var(--muted); 
+    font-weight: bold;
+}
+.metrostation li:last-child{
+    color: var(--muted);
+    list-style: none;
+    font-weight: bold;
+}
+.metrostation li:last-child::after{
+    list-style: none;
+    content: none;
+}
+.transport-page details[open]{
+    background-color: var(--light);
+}
+.transport-page summary:hover{
+    color:var(--muted);
+}
+.metrostation {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap:15px;
+    padding: 0;
+}
+.trip-controls{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 10px 0;
+}
+.trip-controls button{
+    width: 40px;
+    height: 40px;
+    background-color: var(--green);
+    color: white;
+    font-size: 20px;
+    border:none;
+    transition: background-color 0.3s;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.trip-controls button:hover{
+    background-color: var(--deep);
+}
+.trip-controls h3{
+    width: 120px;
+    font-size: 18px;
+}
+#reset{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: var(--green) ;
+    color: white;
+    border: none;
+    border-radius: 8px ;
+    cursor: pointer;
+}
+
+.calculator{
+    background-color: var(--paper);
+    max-width: 400px;
+    margin : 25px auto;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid var(--line);
+}
+.calculator h2{
+    font-size: 28px;
+    text-align: center;
+}
+@media (max-width:600px){
+    .calculator{
+        padding: 15px;
+        margin: 10px;
+    }
+    .transport-page h1{
+        font-size: 24px;
+    }
+    .trip-controls{
+        gap:10px;
+    }
+    .metrostation{
+        flex-direction: column;
+    }
+    .metrostation li::after{
+        content: "↕";
+        display: block;
+    }
+    .metrostation li:last-child::after{
+        content: none;
+    }
+    .transport-page details{
+        padding: 10px;
+    }
+}
